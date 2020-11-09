@@ -10,12 +10,12 @@ Here are the Minimum Viable Product components:
 
 **3) Boards** (11/18/20, 2 Days):
 - Users that are logged in can create new boards for their projects 
-- Users that are logged in can archive and/ or delete their boards 
+- Users that are logged in can archive and/ or delete boards they created
 - Users that are logged in can favorite their boards
 
 **4) Lists & Cards** (11/20/20, 2 Days):
-- Users that are logged in can create or delete lists in a board
-- They can also delete or update the cards in the list 
+- Users that are logged in can create or delete lists boards they are a member of
+- They can also add, update, or delete cards in the list 
 - They can also move the cards to another list or to another position within the list
 
 **5) Sharing Boards** (11/22/20, 2 Days): 
