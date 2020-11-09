@@ -54,23 +54,33 @@
 # **comments**
 | column name | data type | details |
 | --- | --- | --- |
-| `git status` | List all *new or modified* files | `git status` |
-| `git diff` | Show file differences that **haven't been** staged | `git status` |
+| id | integer | not null, primary key |
+| body | text | not null |
+| author_id | integer | not null, indexed, foreign key |
+| card_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+- index on author_id 
+- index on card_id 
 
 # **board_members**
 | column name | data type | details |
 | --- | --- | --- |
-| `git status` | List all *new or modified* files | `git status` |
-| `git diff` | Show file differences that **haven't been** staged | `git status` |
-
-# **board_members**
-| column name | data type | details |
-| --- | --- | --- |
-| `git status` | List all *new or modified* files | `git status` |
-| `git diff` | Show file differences that **haven't been** staged | `git status` |
+| id | integer | not null, primary key |
+| board_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+- index on board_id 
+- index on user_id 
 
 # **card_members**
 | column name | data type | details |
 | --- | --- | --- |
-| `git status` | List all *new or modified* files | `git status` |
-| `git diff` | Show file differences that **haven't been** staged | `git status` |
+| id | integer | not null, primary key |
+| card_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+- index on card_id 
+- index on user_id 
