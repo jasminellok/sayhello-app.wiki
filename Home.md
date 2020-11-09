@@ -1,5 +1,5 @@
 Welcome to the sayhello-app wiki!
 
-MVP List
+[MVP List](https://github.com/jasminellok/sayhello-app/wiki/MVP-List)
 
 Schema 
