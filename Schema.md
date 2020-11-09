@@ -31,7 +31,6 @@
 | board_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- index on author_id 
 - index on board_id 
 
 # **cards**
