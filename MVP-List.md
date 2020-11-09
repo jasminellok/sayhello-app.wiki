@@ -6,14 +6,25 @@ Here are the Minimum Viable Product components:
 - Have a demo feature to test site without signing up
 
 **2) Hosting on Heroku** (11/17/20, 1 Day): 
+- Site set up on Heroku for public access 
 
 **3) Boards** (11/18/20, 2 Days):
+- Users that are logged in can create new boards for their projects 
+- Users that are logged in can archive and/ or delete their boards 
+- Users that are logged in can favorite their boards
 
 **4) Lists & Cards** (11/20/20, 2 Days):
+- Users that are logged in can create or delete lists in a board
+- They can also delete or update the cards in the list 
+- They can also move the cards to another list or to another position within the list
 
 **5) Sharing Boards** (11/22/20, 2 Days): 
+- Users can share their boards with other users to collaborate and view 
+- Team members of the board can add, update, archive, or move cards
 
 **6) Comments and Due Dates** (11/24/20, 2 Days):
+- Members can set due dates for cards
+- Members can add comments on cards 
 
 **7) A production README** (11/26/20, 1 Day):
 
