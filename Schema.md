@@ -40,12 +40,10 @@
 | title | string | not null |
 | description | text |  |
 | due_date | datetime |  |
-| author_id | integer | not null, indexed, foreign key |
 | board_id | integer | not null, indexed, foreign key |
 | list_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- index on author_id 
 - index on board_id 
 - index on list_id 
 
