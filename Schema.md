@@ -39,7 +39,7 @@
 | id | integer | not null, primary key |
 | title | string | not null |
 | description | text |  |
-| due_date | datetime |  |
+| dealdine | datetime |  |
 | board_id | integer | not null, indexed, foreign key |
 | list_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
