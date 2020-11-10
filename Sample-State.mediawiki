@@ -4,10 +4,6 @@
   entities: {
     users:{},
     boards: {},
-
-
-
-
   },
 
   ui: {
