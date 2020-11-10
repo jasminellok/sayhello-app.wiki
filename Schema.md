@@ -69,14 +69,3 @@
 | updated_at | datetime | not null |
 - index on board_id 
 - index on user_id 
-
-# **card_members**
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key |
-| card_id | integer | not null, indexed, foreign key |
-| user_id | integer | not null, indexed, foreign key |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-- index on card_id 
-- index on user_id 
