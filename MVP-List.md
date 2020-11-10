@@ -26,5 +26,5 @@ Here are the Minimum Viable Product components:
 - Members can set due dates for cards
 - Members can add comments on cards 
 
-**7) A production README** (11/26/20, 1 Day):
+**7) A production README** (11/26/20, 1 Day)
 
