@@ -18,10 +18,12 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | title | string | not null |
+| team_id | integer | not null, indexed, foreign key |
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on author_id 
+- index on team_id 
 
 # **lists**
 | column name | data type | details |
@@ -59,4 +61,13 @@
 - index on author_id 
 - index on card_id 
 
-
+# **teams**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| board_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+- index on board_id 
+- index on user_id 
