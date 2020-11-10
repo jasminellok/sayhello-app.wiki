@@ -59,7 +59,7 @@
 - index on author_id 
 - index on card_id 
 
-# **board_members**
+# **board_teams**
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
