@@ -1,9 +1,9 @@
 # HTML
 - GET /StaticPagesController#root
 
-##API Endpoints
+## API Endpoints
 
-### users
+### ### users
 - GET /api/users/:id - returns user account info (username, email)
 - POST /api/users - to sign up
 
