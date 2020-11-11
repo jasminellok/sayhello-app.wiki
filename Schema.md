@@ -43,10 +43,9 @@
 | title | string | not null |
 | description | text |  |
 | deadline | datetime |  |
-| list_ord | integer | not null |
-| card_ord | integer | not null |
 | board_id | integer | not null, indexed, foreign key |
 | list_id | integer | not null, indexed, foreign key |
+| card_ord | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on board_id 
