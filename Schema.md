@@ -18,6 +18,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | title | string | not null |
+| description | text |  |
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -29,6 +30,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | title | string | not null |
+| ord | integer | not null |
 | board_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -41,6 +43,8 @@
 | title | string | not null |
 | description | text |  |
 | deadline | datetime |  |
+| list_ord | integer | not null |
+| card_ord | integer | not null |
 | board_id | integer | not null, indexed, foreign key |
 | list_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
@@ -60,4 +64,13 @@
 - index on author_id 
 - index on card_id 
 
-
+# **board_users**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| board_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+- index on board_id 
+- index on user_id 
