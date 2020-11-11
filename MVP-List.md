@@ -1,4 +1,4 @@
-Here are the Minimum Viable Product components: 
+SayHello is a Trello clone. Trello is an app that helps keep your project tasks organized on schedule. Great for working with others! Here are the Minimum Viable Product components: 
 
 **1) New account creation, login, and guest/demo login** (11/16/20, 2 Days): 
 - Users can sign in, sign out, and sign up
