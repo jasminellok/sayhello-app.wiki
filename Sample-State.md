@@ -53,7 +53,8 @@
             should have measurements added",
             deadline: {Mon Nov 09 2020 03:24:00},
             boardId: 3,
-            listId: 1
+            listId: 1,
+            cardOrd: 1
         },
         2: {
             id: 2,
@@ -61,7 +62,8 @@
             description: "ingredients, measurements, instructions",
             deadline: {Wed Nov 11 2020 03:24:00},
             boardId: 3,
-            listId: 2
+            listId: 2,
+            cardOrd: 1
         },
         3:{
             id: 3,
@@ -69,7 +71,8 @@
             description: "Create Git Repo",
             deadline: {Sat Nov 07 2020 03:24:00},
             boardId: 3,
-            listId: 3
+            listId: 3,
+            cardOrd: 1
         }
     }, 
     comments: {
