@@ -17,19 +17,10 @@
         }
     },
     boards: {
-        1: {
-            id: 1,
-            title: "fullstack project",
-            authorId: 1
-        },
-        2: {
-            id: 2,
-            title: "mern project",
-            authorId: 2
-        },
         3:{
             id: 3,
             title: "recipe app",
+            description: "recipe app holding all our favorite recipes and will generate a grocery list for us",
             authorId: 3
         }
     },
@@ -37,17 +28,21 @@
         1: {
             id: 1,
             title: "Backlog",
-            boardId: 3
+            boardId: 3,
+            ordId: 1
         },
         2: {
             id: 2,
             title: "In Process",
-            boardId: 3
+            boardId: 3,
+            ordId: 2
+
         },
         3:{
             id: 3,
             title: "Review Needed",
-            boardId: 3
+            boardId: 3,
+            ordId: 3
         }
     },
     cards: {
