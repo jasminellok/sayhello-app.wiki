@@ -20,7 +20,7 @@ Here are the Minimum Viable Product components:
 
 **5) Sharing Boards** (11/22/20, 2 Days): 
 - Users can share their boards with other users to collaborate and view 
-- Team members of the board can add, update, archive, or move cards
+- Members of the board can add, update, archive, or move cards
 
 **6) Comments and Due Dates** (11/24/20, 2 Days):
 - Members can set due dates for cards
