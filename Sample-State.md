@@ -20,7 +20,8 @@
         3:{
             id: 3,
             title: "recipe app",
-            description: "recipe app holding all our favorite recipes and will generate a grocery list for us",
+            description: "recipe app holding all our favorite recipes and will 
+generate a grocery list for us",
             authorId: 3
         }
     },
