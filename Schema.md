@@ -13,7 +13,7 @@
 - index on email, unique: true 
 - index on session_token, unique: true
 
-``` **boards** ```
+### **``` boards ```**
 | column name | data type | details |
 | --- | --- | --- |
 | ```id``` | integer | not null, primary key |
@@ -25,7 +25,7 @@
 - index on author_id
 - author_id references users
 
-``` **lists**```
+### **``` lists ```**
 | column name | data type | details |
 | --- | --- | --- |
 | ```id``` | integer | not null, primary key |
@@ -37,7 +37,7 @@
 - index on board_id 
 - board_id references boards
 
-```**cards**```
+### **``` cards ```**
 | column name | data type | details |
 | --- | --- | --- |
 | ```id``` | integer | not null, primary key |
@@ -51,7 +51,7 @@
 - index on list_id 
 - list_id references lists 
 
-```**comments**```
+### **``` comments ```**
 | column name | data type | details |
 | --- | --- | --- |
 | ```id``` | integer | not null, primary key |
@@ -65,8 +65,7 @@
 - index on card_id
 - card_id references cards 
 
-
-```**board_users**```
+### **``` board_users ```**
 | column name | data type | details |
 | --- | --- | --- |
 | ```id``` | integer | not null, primary key |
