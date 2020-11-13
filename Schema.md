@@ -1,9 +1,9 @@
 
-# **users**
+# ``` **users** ```
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| username | string | not null, indexed, unique |
+| full_name | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
@@ -22,8 +22,8 @@
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- index on author_id 
-- index on team_id 
+- index on author_id
+- author_id references users
 
 # **lists**
 | column name | data type | details |
@@ -35,6 +35,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on board_id 
+- board_id references boards
 
 # **cards**
 | column name | data type | details |
@@ -43,13 +44,12 @@
 | title | string | not null |
 | description | text |  |
 | deadline | datetime |  |
-| board_id | integer | not null, indexed, foreign key |
 | list_id | integer | not null, indexed, foreign key |
 | card_ord | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- index on board_id 
 - index on list_id 
+- list_id references lists 
 
 # **comments**
 | column name | data type | details |
@@ -61,7 +61,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on author_id 
-- index on card_id 
+- author_id references users
+- index on card_id
+- card_id references cards 
+
 
 # **board_users**
 | column name | data type | details |
@@ -72,4 +75,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on board_id 
+- board_id references board
 - index on user_id 
+- user_id references users
