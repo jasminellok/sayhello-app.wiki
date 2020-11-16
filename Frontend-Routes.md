@@ -11,7 +11,7 @@
 
 
 - `/user/:userId`
-  - `UserIndex`
+  - `UserProfile`
 
 
 - `/boards` 
@@ -26,11 +26,12 @@
   - `MemberIndex` (will render `MemberIndexItem`)
   - `CardIndex` (will render `CardIndexItem`)
   - `ListForm`
-  - `CardForm` (signup container)
+  - `CardForm` (create card container)
 
 
 - `/board/card/:cardId`
-  - `CardForm` 
-  - `CardIndexItem` 
-  - (Can edit card and add comments)
+  - `CardForm` (edit card container)
+  - `CommentForm`
+  - `CommentIndex` (will render `CommentIndexItem`)
+
 
