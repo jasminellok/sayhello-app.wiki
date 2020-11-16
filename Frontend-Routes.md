@@ -7,8 +7,8 @@
 ### ```/signup```
 * ```SessionForm``` (signup container)
 
-* ```/user/:userId```
-** ```UserIndex``` 
+### ```/user/:userId```
+* ```UserIndex``` 
 
 * ```/boards``` (render components of all the boards)
 ** ```BoardIndex``` 
