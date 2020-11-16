@@ -1,16 +1,20 @@
 ### ```/ ``` 
 *  splash
 
+
 ### ```/login```
 * ```SessionForm``` (login container)
+
 
 ### ```/signup```
 * ```SessionForm``` (signup container)
 
+
 ### ```/user/:userId```
 * ```UserIndex``` 
 
-* ```/boards``` (render components of all the boards)
+
+### ```/boards``` (render components of all the boards)
 ** ```BoardIndex``` 
 *** ```BoardIndexItem``` 
 
