@@ -38,7 +38,9 @@
 - `PATCH /api/cards/:id` - to update a card from a list 
 
 ### `comments`
+(Nested under Card)
 - `GET /api/cards/:card_id/comments` - returns all comments of specific card 
-- `POST /api/cards/:card_id/comments` - to create new comment 
-- `DELETE /api/cards/:card_id/comments/:id` - to remove a comment 
-- `PATCH /api/cards/:card_id/comments/:id` - to update a comment 
+(Not Nested)
+- `POST /api/comments/:id` - to create new comment 
+- `DELETE /api/comments/:id` - to remove a comment 
+- `PATCH /api/comments/:id` - to update a comment 
