@@ -1,6 +1,6 @@
 * ```/ ``` 
 
-**  splash
+** splash
 
 - ```/login```
 -- ```SessionForm``` (login container)
