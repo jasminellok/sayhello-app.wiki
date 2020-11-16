@@ -15,14 +15,13 @@
 
 
 ### ```/boards``` (render components of all the boards)
-** ```BoardIndex``` 
-*** ```BoardIndexItem``` 
+* ```BoardIndex``` (will render ```BoardIndexItem```) 
 
 
-* ```/board/:boardId```
+### ```/board/:boardId```
 ** BoardsIndexItem 
 
-* /board/card/:cardId
+### /board/card/:cardId
 **CardIndex 
 **CardIndexItem 
 (Can edit card and add comments)
