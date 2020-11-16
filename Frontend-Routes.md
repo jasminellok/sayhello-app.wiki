@@ -2,12 +2,12 @@
   - splash
 
 
-### ```/login```
-* ```SessionForm``` (login container)
+- `/login`
+  - `SessionForm` (login container)
 
 
-### ```/signup```
-* ```SessionForm``` (signup container)
+- `/signup`
+  - `SessionForm` (signup container)
 
 
 ### ```/user/:userId```
