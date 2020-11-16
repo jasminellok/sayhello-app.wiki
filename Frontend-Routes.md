@@ -5,7 +5,7 @@
 * ```SessionForm``` (login container)
 
 ### ```/signup```
-** ```SessionForm``` (signup container)
+* ```SessionForm``` (signup container)
 
 * ```/user/:userId```
 ** ```UserIndex``` 
