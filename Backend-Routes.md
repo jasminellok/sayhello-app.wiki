@@ -40,6 +40,7 @@
 ### `comments`
 (Nested under Card)
 - `GET /api/cards/:card_id/comments` - returns all comments of specific card 
+
 (Not Nested)
 - `POST /api/comments/:id` - to create new comment 
 - `DELETE /api/comments/:id` - to remove a comment 
