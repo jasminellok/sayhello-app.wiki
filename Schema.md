@@ -10,6 +10,7 @@
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 - index on ```email```, unique: true 
+- index on ```full_name```, unique: true 
 
 ### **``` boards ```**
 | column name | data type | details |
