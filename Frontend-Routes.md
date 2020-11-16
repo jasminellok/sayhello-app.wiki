@@ -18,11 +18,11 @@
   - `BoardIndex` (will render `BoardIndexItem`) 
 
 
-### ```/board/:boardId```
-* BoardsIndexItem 
+- `/board/:boardId`
+  - `BoardsIndexItem` 
 
-### ```/board/card/:cardId```
-* CardIndex 
-* CardIndexItem 
-(Can edit card and add comments)
+- `/board/card/:cardId`
+  - `CardIndex` 
+  - `CardIndexItem` 
+  - (Can edit card and add comments)
 
