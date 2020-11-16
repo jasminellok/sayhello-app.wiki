@@ -10,12 +10,12 @@
   - `SessionForm` (signup container)
 
 
-### ```/user/:userId```
-* ```UserIndex``` 
+- `/user/:userId`
+  - `UserIndex`
 
 
-### ```/boards``` (render components of all the boards)
-* ```BoardIndex``` (will render ```BoardIndexItem```) 
+- `/boards` (render components of all the boards)
+  - `BoardIndex` (will render `BoardIndexItem`) 
 
 
 ### ```/board/:boardId```
