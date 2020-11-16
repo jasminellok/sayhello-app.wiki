@@ -1,5 +1,5 @@
 - ```/ ```
--- splash page
+** splash page
 
 - ```/login```
 -- ```SessionForm``` (login container)
