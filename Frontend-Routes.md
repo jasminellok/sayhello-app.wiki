@@ -21,7 +21,7 @@
 ### ```/board/:boardId```
 * BoardsIndexItem 
 
-### /board/card/:cardId
+### ```/board/card/:cardId```
 * CardIndex 
 * CardIndexItem 
 (Can edit card and add comments)
