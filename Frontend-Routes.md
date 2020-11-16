@@ -20,7 +20,7 @@
 
 
 - `/board/:boardId`
-  - `BoardsIndexItem` 
+  - `BoardsShow` 
   - `BoardEdit`
   - `ListIndex` (will render `ListIndexItem`)
   - `MemberIndex` (will render `MemberIndexItem`)
@@ -30,6 +30,7 @@
 
 
 - `/board/card/:cardId`
+  - `CardShow`
   - `CardForm` (edit card container)
   - `CommentForm`
   - `CommentIndex` (will render `CommentIndexItem`)
