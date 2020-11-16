@@ -4,7 +4,7 @@
 ### ```/login```
 * ```SessionForm``` (login container)
 
-* ```/signup```
+### ```/signup```
 ** ```SessionForm``` (signup container)
 
 * ```/user/:userId```
