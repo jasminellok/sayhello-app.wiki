@@ -19,10 +19,10 @@
 
 
 ### ```/board/:boardId```
-** BoardsIndexItem 
+* BoardsIndexItem 
 
 ### /board/card/:cardId
-**CardIndex 
-**CardIndexItem 
+* CardIndex 
+* CardIndexItem 
 (Can edit card and add comments)
 
