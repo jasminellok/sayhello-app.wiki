@@ -6,17 +6,17 @@
         1: {
             id: 1,
             fullName: "jasmine lok"
-            username: "jasminelok"
+            email: "jasminelok@gmail.com"
         },
         2: {
             id: 2,
             fullName: "tony chen"
-            username: "tonychen"
+            email: "tonychen@gmail.com"
         },
         3:{
             id: 3,
             fullName: "tahmi nanizam"
-            username: "tahminanizam"
+            email: "tahminanizam@gmail.com"
         }
     },
     boards: {
