@@ -102,7 +102,7 @@
   },
 
   session: { 
-    currentUserId: 1
+    currUserId: 1
   }
 
 } 
