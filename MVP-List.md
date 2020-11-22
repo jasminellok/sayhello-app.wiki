@@ -9,8 +9,8 @@ SayHello is a Trello clone. Trello is an app that helps keep your project tasks 
 - Have a demo feature to test site without signing up
 
 **3) Boards** (11/19/20, 2 Days):
-- Users that are logged in can create new boards and a description for their projects 
-- Users that are logged in can archive and/ or delete boards they created
+- Users that are logged in can create new boards 
+- Users that are logged in can update the name of their board and add a description to the board
 
 **4) Lists & Cards** (11/21/20, 2 Days):
 - Users that are logged in can create, update(rearrange) or delete lists they are a member of
