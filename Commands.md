@@ -13,3 +13,6 @@ npm install
 ----
 bundle exec rails s -- for server
 npm start ---start webpack to work 
+
+-----
+https://open.appacademy.io/learn/swe-in-person/react/rails-react-redux-configuration-checklist
