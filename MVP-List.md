@@ -18,7 +18,7 @@ SayHello is a Trello clone. Trello is an app that helps keep your project tasks 
 
 **5) Sharing Boards** (11/23/20, 2 Days): 
 - Users can share their boards with other users to collaborate and view 
-- Members of the board can add, update, archive, or move cards
+- Members of the board can add, or update lists, cards, and comments
 
 **6) Comments and Due Dates** (11/25/20, 3 Days):
 - Members can set due dates for cards
